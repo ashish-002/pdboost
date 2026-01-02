@@ -8,7 +8,7 @@ if os.path.exists("README.md"):
 
 setup(
     name="pdboost",
-    version="0.1.1",
+    version="0.1.2",
     description="A drop-in accelerator for Pandas using DuckDB (Zero-Copy).",
     long_description=long_description,
     long_description_content_type="text/markdown",
@@ -19,6 +19,7 @@ setup(
     install_requires=[
         "pandas>=1.5.0",
         "duckdb>=0.9.0",
+        "polars>=0.19.0",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
